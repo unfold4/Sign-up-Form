@@ -1,0 +1,130 @@
+@font-face {
+  font-family: norse;
+  src: url(font/Norse.otf) format('opentype');
+}
+
+*{
+  padding: 0px;
+  margin: 0px;
+  border: 0px;
+}
+
+
+.Main .greenPic{
+  height: 100vh;
+  width: auto;
+
+}
+
+.Main{
+  display: flex;
+  background-color: rgb(248, 248, 248);;
+}
+
+
+
+.Main .right .topTxt{
+padding-top: 10rem;
+padding-bottom: 6rem;
+padding-left: 4rem;
+padding-right: 14rem;
+background-color: rgb(248, 248, 248);
+}
+
+.Main .right .topTxt p{
+font-size: 1.5rem;
+}
+
+div.form{
+padding-top: 2rem;
+padding-bottom: 6rem;
+padding-left: 4rem;
+padding-right: 2rem;
+background-color: white;
+
+}
+
+form input{
+border: 1px solid #E5E7EB;
+border-radius: 1.6px;
+}
+
+.bottomShi{
+padding-top: 3rem;
+padding-left: 4rem;
+padding-right: 14rem;
+
+
+}
+
+
+
+.bottomShi button{
+  border-radius: 8px;
+  background-color: #596D48 ;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: white;
+
+}
+
+.bottomShi .btmTxt{
+  margin-top:2rem ;
+
+}
+.bottomShi .btmTxt a{
+  color: #596D48;  
+}
+
+
+
+.Form {
+  margin-right: 4rem;
+}
+
+
+
+
+
+.Row{
+  display: flex;
+  height: 5rem;
+  gap: 5rem;
+}
+
+.Row>div{
+  width: 20rem;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.Row>div>input{
+  flex: 1 1 0;
+
+}
+
+input:invalid{
+  border: 1px solid red;
+}
+
+input:valid{
+  border: 1px solid green;
+}
+
+.imgTxt{
+  background-color: black;
+  opacity: 0.5;
+  color: white;
+  height: 3rem;
+  padding: 0.5rem;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+
+}
+
